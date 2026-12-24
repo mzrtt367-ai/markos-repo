@@ -371,6 +371,29 @@ Description: MARK OS Android lane - Flathub remote (system-wide)
  عشان خانة أندرويد في متجر MARK تلاقي اللي محتاجاه من أول لحظة.
  APK Starter نفسه مش بيتسطّب هنا: المتجر بينزّله لما المستخدم يطلبه.
 
+Package: markos-apps
+Version: 1.0.0
+Architecture: all
+Maintainer: MARK OS <packages@markos.local>
+Installed-Size: 24
+Depends: dolphin, evolution
+Recommends: kio-extras, evolution-data-server, xdg-utils
+Filename: pool/main/markos-apps_1.0.0_all.deb
+Size: 1912
+MD5sum: 16e6f3d942fc2d0e74c62ccc7c035d73
+SHA1: cf29737d2104cb580afb77e23eee28e71fae4c88
+SHA256: 24a4e4b1481b5b3651d7b6a999272c7d50896784adac4a645c96612e86db14f2
+Section: metapackages
+Priority: optional
+Description: MARK OS ready-made default applications (mail and files)
+ Installs the ready-made applications MARK OS uses as its defaults and sets
+ them as the handlers for mailto: and for folders (inode/directory):
+ Evolution for mail, Dolphin for files.
+ .
+ The applications keep their own upstream look, theme and identity. This
+ package only writes the default-handler entries; it does not ship colour
+ schemes, icon themes or any other appearance changes.
+
 Package: markos-apt-policy
 Version: 1.0.0
 Architecture: all
