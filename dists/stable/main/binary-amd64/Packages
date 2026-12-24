@@ -19,6 +19,22 @@ Description: Mark Guard - on-demand virus scanner for MARK OS
  it. No daemon, no background service, no scheduled scan. Uses the system
  ClamAV database, and refuses to claim a scan when the engine is not working.
 
+Package: markguard-runtime
+Version: 33.4.11
+Architecture: amd64
+Maintainer: MARK OS <mark@markos.local>
+Installed-Size: 268292
+Depends: libnss3, libgbm1, libdrm2, libxkbcommon0, libgtk-3-0 | libgtk-3-0t64, libasound2 | libasound2t64, libatk1.0-0 | libatk1.0-0t64, libatk-bridge2.0-0 | libatk-bridge2.0-0t64, libcups2 | libcups2t64, libx11-6, libxcomposite1, libxdamage1, libxrandr2, libxfixes3, libpango-1.0-0, libcairo2
+Filename: pool/main/markguard-runtime_33.4.11_amd64.deb
+Size: 77420820
+MD5sum: ff7d6059fbcd4efee12f08495384a451
+SHA1: 169463cee5a472d88f56b0be972f43321aee6e73
+SHA256: 5b36ccd31c7eca2c3434354ae43d849f7fadda3a2bad8d266d6a5918913e7ef1
+Section: utils
+Priority: optional
+Description: Mark Guard runtime - the Electron engine Mark Guard runs on
+ Installed once. Application updates ship only the small markguard package.
+
 Package: markos-branding
 Version: 1.0.0
 Architecture: all
