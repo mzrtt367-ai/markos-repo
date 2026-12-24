@@ -181,7 +181,7 @@ Maintainer: MARK OS <mark@markos.local>
 Installed-Size: 260
 Depends: python3 (>= 3.10), python3-pyqt6 | python3-tk, xdotool, xclip | xsel
 Recommends: ydotool, libnotify-bin, fonts-noto-core
-Filename: pool/main/markhands_1.0.0_all-b56d1bf1.deb
+Filename: pool/main/markhands_1.0.0_all.deb
 Size: 37766
 MD5sum: 4098c61d4ea963ef6e5540c77111aee7
 SHA1: bec2894ab92e398c53fb6521abea05b58e5626f3
