@@ -234,6 +234,57 @@ Description: MARK OS - Mark's hands: mouse and keyboard with an Arabic approval 
  Log window in the applications menu: "Mark hands log".
  Check everything with: mark-hands self-check
 
+Package: markhands
+Version: 1.0.1
+Architecture: all
+Maintainer: MARK OS <mark@markos.local>
+Installed-Size: 280
+Depends: python3 (>= 3.10), python3-pyqt6 | python3-tk, xdotool, xclip | xsel
+Recommends: ydotool, libnotify-bin, fonts-noto-core
+Filename: pool/main/markhands_1.0.1_all.deb
+Size: 40808
+MD5sum: 00c570e31f6dffbe1cf4d7dcd06b9afb
+SHA1: 777438daf3fb424a4d61c440a6564b50b8d6c914
+SHA256: 7072d6df67ac9d8649915fa846de670c376858f42e09281fd5065c6fc367d2ff
+Section: utils
+Priority: optional
+Homepage: https://github.com/mzrtt367-ai/markos-repo
+Description: MARK OS - Mark's hands: mouse and keyboard with an Arabic approval card
+ Mark can now actually act: move the mouse, click, type, press keys and
+ open programs. Every step that types or changes something asks first with
+ an Arabic card (what Mark wants to do, why, and how long is left), writes
+ a line to an audit log, and can be stopped at any moment.
+ .
+ The package does not rebuild Mark. It routes the app's existing
+ move_mouse/click_at/type_text/press_keys tools through a single gate by
+ replacing resources/app/input.js, keeping the original as a backup.
+ Mouse moves and scrolling pass silently; clicks, typing, keys and opening
+ programs always ask. No shell commands at all.
+ .
+ Stop: Ctrl+Alt+H, the "stop Mark" button on the card, or mark-hands stop.
+ Log window in the applications menu: "Mark hands log".
+ Check everything with: mark-hands self-check
+
+Package: markos-apk
+Version: 1.0.0
+Architecture: all
+Maintainer: MARK OS <packages@markos.local>
+Installed-Size: 32
+Depends: flatpak
+Recommends: markstore
+Filename: pool/main/markos-apk_1.0.0_all.deb
+Size: 5124
+MD5sum: e0fe8a5099e3af0a1480a079bba301f0
+SHA1: a537cc4f107e3ddb1bc54e6af966e3b6ed529965
+SHA256: 093d5cba030ebc2164356ffcc715c06714827257450de26debfb376bbce4ae70
+Section: admin
+Priority: optional
+Description: MARK OS Android lane - Flathub remote (system-wide)
+ يثبّت flatpak، ويضيف مستودع Flathub على مستوى النظام من ملف
+ flathub.flatpakrepo المرفق (بمفتاح التوقيع، من غير نت وقت التثبيت)،
+ عشان خانة أندرويد في متجر MARK تلاقي اللي محتاجاه من أول لحظة.
+ APK Starter نفسه مش بيتسطّب هنا: المتجر بينزّله لما المستخدم يطلبه.
+
 Package: markos-apt-policy
 Version: 1.0.0
 Architecture: all
@@ -347,6 +398,26 @@ Size: 763100
 MD5sum: ebddaeedeebb2ec406b8f0334dae9bed
 SHA1: a4c58dc0066f08617333674a4e0ac7297d23c9cb
 SHA256: 26db998a2488dcbbc3d1b9319f87b9e593434510e9b4562e7e076aeb30fe5dc3
+Section: utils
+Priority: optional
+Description: متجر MARK - app store for MARK OS
+ متجر تطبيقات بواجهة عربية بثلاث خانات: لينكس (apt/pacman)،
+ ويندوز (Wine)، وأندرويد (APK Starter / Android Translation Layer).
+ بيثبّت ويشيل ويفتح التطبيقات، ويعرض التحديثات المتاحة من مستودعات
+ النظام و F-Droid. الواجهة PyQt6، وكل العمليات بتتم على الجهاز نفسه.
+
+Package: markstore
+Version: 1.6.0
+Architecture: all
+Maintainer: MARK OS <packages@markos.local>
+Installed-Size: 1144
+Depends: python3 (>= 3.9)
+Recommends: python3-pyqt6 | python-pyqt6, fonts-noto-core, policykit-1 | polkitd | polkit
+Filename: pool/main/markstore_1.6.0_all.deb
+Size: 763704
+MD5sum: bf58ad245fa0a480bb4615699c31d3a8
+SHA1: 113c73f14fc87795708cf9a34cadfb13b7368364
+SHA256: 0b180a39a10d6d53fd96ad4aa874a29feb1d48918e853979cc13ca7e0e3e8ddd
 Section: utils
 Priority: optional
 Description: متجر MARK - app store for MARK OS
