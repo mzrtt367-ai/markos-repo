@@ -1,0 +1,63 @@
+Package: markshell
+Version: 1.0.1
+Architecture: all
+Maintainer: MARK OS <mark@markos.local>
+Installed-Size: 408
+Depends: python3 (>= 3.8)
+Recommends: python3-pyqt6
+Filename: pool/main/markshell_1.0.1_all.deb
+Size: 59872
+MD5sum: 7bde0c733f6e0488b3d372a38fc56c8d
+SHA1: 4d21fe67e09b6821bb5aafdc78951778bb421066
+SHA256: 5d691343fe86f3d7573bdbb1470879e5752320256967a81108dfb0ecd3eb0ae1
+Section: utils
+Priority: optional
+Homepage: https://github.com/mark-os/markshell
+Description: MARK OS shell features (search, control centre, study mode)
+ Six system features for MARK OS in one package: a first-run welcome screen,
+ one search box for apps, files and settings, a Mark assistant button,
+ a Mark-styled control centre (volume, brightness, wifi, bluetooth,
+ notifications), screenshot and screen recording, and a study mode with a
+ timer and a report.
+ .
+ Everything that cannot work on the machine says so with the reason instead
+ of showing a fake state. mark-shell --self-check prints the whole picture.
+
+Package: markstore
+Version: 1.5.0
+Architecture: all
+Maintainer: MARK OS <packages@markos.local>
+Installed-Size: 1144
+Depends: python3 (>= 3.9)
+Recommends: python3-pyqt6 | python-pyqt6, fonts-noto-core, policykit-1 | polkitd | polkit
+Filename: pool/main/markstore_1.5.0_all.deb
+Size: 763100
+MD5sum: ebddaeedeebb2ec406b8f0334dae9bed
+SHA1: a4c58dc0066f08617333674a4e0ac7297d23c9cb
+SHA256: 26db998a2488dcbbc3d1b9319f87b9e593434510e9b4562e7e076aeb30fe5dc3
+Section: utils
+Priority: optional
+Description: متجر MARK - app store for MARK OS
+ متجر تطبيقات بواجهة عربية بثلاث خانات: لينكس (apt/pacman)،
+ ويندوز (Wine)، وأندرويد (APK Starter / Android Translation Layer).
+ بيثبّت ويشيل ويفتح التطبيقات، ويعرض التحديثات المتاحة من مستودعات
+ النظام و F-Droid. الواجهة PyQt6، وكل العمليات بتتم على الجهاز نفسه.
+
+Package: sahm-layer-brave
+Version: 0.1.0
+Architecture: all
+Maintainer: MARK OS <root@markos.local>
+Installed-Size: 296
+Depends: python3, brave-browser | brave-browser-stable, clamav
+Recommends: fonts-noto-core
+Filename: pool/main/sahm-layer-brave_0.1.0_all.deb
+Size: 158664
+MD5sum: e58b07e5ccb8259a59bc843b631a48b6
+SHA1: d2cf8123c27015da76b4df12a0e6c8db3d94bbfa
+SHA256: 8e5b19d09c5d5314b3e9fc481709278281dbed79bd7f282aea4a560b2398302b
+Section: web
+Priority: optional
+Description: MARK OS browser layer — Mark assistant, download scanner, start page
+ Adds Mark (the in-browser assistant), a ClamAV-backed download scanner,
+ and the MARK OS start page on top of Brave. Variant: brave.
+
