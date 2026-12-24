@@ -53,13 +53,24 @@ jobs:
         run: |
           git config user.name "markos-repo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then
-            echo "nothing to commit"
-          else
+          # أكتر من حد ممكن يرفع في نفس اللحظة، فلو الدفع اتصادم بنعيد من آخر نسخة على main
+          for attempt in 1 2 3 4; do
+            ./build-repo.sh >/dev/null
+            git add -A
+            if git diff --cached --quiet; then
+              echo "nothing to commit"
+              exit 0
+            fi
             git commit -m "rebuild apt indexes [skip ci]"
-            git push
-          fi
+            if git push; then
+              echo "pushed indexes (attempt $attempt)"
+              exit 0
+            fi
+            echo "push race on attempt $attempt — resyncing with main"
+            git fetch origin main && git reset --hard origin/main
+          done
+          echo "could not push indexes after 4 attempts" >&2
+          exit 1
 
       - name: Stage site
         run: |
