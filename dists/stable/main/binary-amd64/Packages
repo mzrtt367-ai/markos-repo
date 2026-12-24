@@ -1,3 +1,24 @@
+Package: markguard
+Version: 1.0.0
+Architecture: all
+Maintainer: MARK OS <mark@markos.local>
+Installed-Size: 860
+Depends: markguard-runtime (>= 33.4.11)
+Recommends: clamav
+Suggests: clamav-freshclam
+Filename: pool/main/markguard_1.0.0_all.deb
+Size: 262716
+MD5sum: c3532353d4e9c8262889edc70245ed3e
+SHA1: c2042fdbbc4a07b9607b9fe156a1d9b23010c345
+SHA256: 08c04ad67b1b373957a4e4aa6446515e0efcad68b3b6db2d6853db68f34e3494
+Section: utils
+Priority: optional
+Homepage: https://github.com/markos
+Description: Mark Guard - on-demand virus scanner for MARK OS
+ Scans files, folders and USB sticks when you open it, and exits when you close
+ it. No daemon, no background service, no scheduled scan. Uses the system
+ ClamAV database, and refuses to claim a scan when the engine is not working.
+
 Package: markshell
 Version: 1.0.1
 Architecture: all
