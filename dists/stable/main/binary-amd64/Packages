@@ -56,6 +56,35 @@ Description: Egyptian Arabic dictation into any app for MARK OS
  Full support on the Plasma X11 session. On Wayland it inserts through kdotool or
  wtype when one of them is installed, otherwise it leaves the text on the clipboard.
 
+Package: mark-doctor
+Version: 1.0.0
+Architecture: all
+Maintainer: MARK OS <packages@markos.local>
+Installed-Size: 312
+Depends: python3 (>= 3.8)
+Recommends: python3-pyqt6, fonts-noto-core, smartmontools, pkexec | policykit-1
+Filename: pool/main/mark-doctor_1.0.0_all.deb
+Size: 130458
+MD5sum: 13938324a50d733768ac22397a3d7376
+SHA1: b58608f31e85e6433f4d79cb600e4aef2823b274
+SHA256: dda5e729c3cdb23c5809aa38ad11d50fd2f0cd453d30b12c52d68eeb71bc2c20
+Section: utils
+Priority: optional
+Homepage: https://github.com/mzrtt367-ai/markos-repo
+Description: طبيب الملفات - فحص الملفات التالفة والناقصة والحل بلغة مفهومة
+ بيفحص ملفات النظام بـ dpkg -V و dpkg --audit ويقول إيه اللي اتغير أو ضاع من
+ الحزم، ولو ينفع يرجّعه من نسخة الحزمة المخزنة على الجهاز من غير نت. بيشوف
+ الحزم اللي وقفت في نص التنصيب والاعتماديات المكسورة، وحالة الهارد (SMART لو
+ موجود، المساحة، القطاعات التالفة، أخطاء نظام الملفات)، والروابط المكسورة
+ والملفات الفاضية في الأماكن المهمة. وفي مجلد المستخدم بيدوّر على الصور
+ والفيديوهات والملفات المضغوطة التالفة أو المقطوعة ويقول اسم الملف ومشكلته.
+ .
+ كل مشكلة ليها زرار حل بيشرح إيه اللي هيعمله الأول. البرنامج مش بيمسح أي ملف
+ من ملفات المستخدم، ومش بيعمل fsck، ومش بيلمس أقسام القرص.
+ .
+ الواجهة PyQt6 بنفس ألوان وخطوط مارك، وفيه كمان تقرير في الترمنال:
+ mark-doctor --scan
+
 Package: mark-keys
 Version: 1.0.0
 Architecture: all
