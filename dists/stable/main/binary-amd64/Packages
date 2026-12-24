@@ -260,6 +260,34 @@ Description: MARK OS names for an installed system
  on the machine are skipped, so the package installs on a system that does not
  have all of them.
 
+Package: markos-session
+Version: 1.1.0
+Architecture: all
+Maintainer: MARK OS <markos@mark.local>
+Installed-Size: 56
+Depends: plasma-session-x11 (>= 4:6.6.7-0ubuntu0.1), kwin-x11
+Filename: pool/main/markos-session_1.1.0_all.deb
+Size: 3864
+MD5sum: 2c6fef3ea709d60f6d48cf46ec504e6d
+SHA1: 1b0f37c5b7810ec8d28e08f439783246cc99c5a0
+SHA256: 242b0598f599508596453e1a647eb7992a88bebd5d57a3ac938aa5dbcad05291
+Section: admin
+Priority: optional
+Description: Plasma on X11 as the default session and login screen
+ Makes the login screen open Plasma on X11 (plasmax11.desktop) instead of Plasma
+ on Wayland, and runs the login screen itself on X11: 10-markos-session.conf sets
+ the session, 40-markos-greeter.conf sets DisplayServer=x11 (read after the
+ theme's 30-horusos.conf, which sets wayland), and the postinst points SDDM's
+ recorded session (/var/lib/sddm/state.conf) at plasmax11.desktop.
+ .
+ Ships /etc/apt/preferences.d/99-markos-session, without which the image's own
+ horusos-design pin sends plasma-session-x11 back to 4:6.6.4 and apt cannot
+ install it beside the installed plasma-workspace 4:6.6.7.  With the pin in
+ place, "apt install markos-session" resolves both packages by itself.
+ .
+ Depends on plasma-session-x11 (the session file and startplasma-x11) and
+ kwin-x11 (the X11 window manager).  Nothing in the postinst fails the install.
+
 Package: markshell
 Version: 1.0.1
 Architecture: all
