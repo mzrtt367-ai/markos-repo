@@ -137,6 +137,35 @@ Description: عدّاد بيانات مارك - internet usage per program for M
  mark-data --self-check prints which of those sources really work on the
  machine, and says so plainly when one of them does not.
 
+Package: markexe
+Version: 1.0.0
+Architecture: all
+Maintainer: MARK OS <mzrtt367@gmail.com>
+Installed-Size: 184
+Depends: python3 (>= 3.9)
+Recommends: python3-pyqt6, wine, dxvk
+Filename: pool/main/markexe_1.0.0_all.deb
+Size: 24728
+MD5sum: 517648d3a4b332825e29adb1d690d455
+SHA1: aeb9316760a4e0545661036070cfeef5afc3efc1
+SHA256: a2d192feb16b6850bde18980af673e0e11dd734921c687b4c72fa6126cd795d6
+Section: utils
+Priority: optional
+Homepage: https://github.com/mzrtt367-ai/markos-repo
+Description: double-click a Windows .exe and MARK OS installs it properly
+ Any .exe from outside the store: double-click it and MARK makes it a real
+ program - its own Wine prefix, DXVK when the program needs Direct3D, a cover
+ built from the program's own icon, and a line in the applications menu and in
+ the store's installed list.
+ .
+ Nothing is shared between programs: every program gets a prefix of its own, so
+ one broken program cannot damage another. The window says in Egyptian Arabic
+ what it is about to do and asks before anything heavy (downloading Wine or
+ DXVK, running the installer).
+ .
+ Removing a program deletes its menu entry, its cover and its own prefix, and
+ nothing else.
+
 Package: markguard
 Version: 1.0.0
 Architecture: all
