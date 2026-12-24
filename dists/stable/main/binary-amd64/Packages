@@ -170,6 +170,30 @@ Description: مفاتيح مارك - all Mark API keys in one page
   المفاتيح مش بتتكتب في أي لوج، وبتتخزن في خزنة النظام لو موجودة، وإلا في مخزن
   مارك المشترك بصلاحية 600. الواجهة PyQt6 وبتشترك في نفس ألوان وخطوط مارك.
 
+Package: mark-mail
+Version: 1.0.0
+Architecture: all
+Maintainer: MARK OS <packages@markos.local>
+Installed-Size: 568
+Depends: python3 (>= 3.9)
+Recommends: python3-pyqt6, libsecret-tools, libnotify-bin, fonts-noto-core
+Filename: pool/main/mark-mail_1.0.0_all.deb
+Size: 194428
+MD5sum: 19200b53315ed05a7d273551d7efb8c4
+SHA1: 3996d30a2d4cbbe0704b1b6bbe2784e7d52f6eba
+SHA256: b2ff58bbb6149266ce422c0685e5b6439fc1b84923292898ee32518e54569738
+Section: mail
+Priority: optional
+Homepage: https://github.com/mzrtt367-ai/markos-repo
+Description: بريد مارك - عميل بريد سريع ولحظي لـMARK OS
+  IMAP و SMTP حقيقيين، والرسايل بتوصل لحظيًا بـIDLE مش فحص كل شوية.
+  قراءة وإرسال ورد وإعادة توجيه، مرفقات، بحث محلي وعلى السيرفر، ومجلدات.
+  إشعار على الشاشة لما تيجي رسالة، وواجهة عربي مصري RTL بأسود وذهبي زي مارك.
+  .
+  كلمة السر بتتخزن في خزنة النظام (Secret Service)، ولو مفيش خزنة في ملف مشفر
+  بصلاحية 600 - مش نص صريح. الواجهة PyQt6 في Recommends، والأوامر
+  (--headless, --sync, --doctor, --self-test) شغالة بـPython القياسي لوحده.
+
 Package: markdata
 Version: 1.0.0
 Architecture: all
