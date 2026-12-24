@@ -85,6 +85,39 @@ Description: طبيب الملفات - فحص الملفات التالفة وا
  الواجهة PyQt6 بنفس ألوان وخطوط مارك، وفيه كمان تقرير في الترمنال:
  mark-doctor --scan
 
+Package: mark-files
+Version: 1.0.0
+Architecture: all
+Maintainer: MARK OS <mark@markos.local>
+Installed-Size: 178
+Depends: python3 (>= 3.9)
+Recommends: python3-pyqt6, poppler-utils, fonts-noto-core
+Filename: pool/main/mark-files_1.0.0_all.deb
+Size: 56052
+MD5sum: ff47cb6d6c909a3f0171c4350b7732d9
+SHA1: 19b09c0cf31ba021562bacbd3903c931ff864b89
+SHA256: 3f99d9335c61a6eaae13fc1390b40a6aa51046fafbfdf5e70dd6b28ca86abaaa
+Section: utils
+Priority: optional
+Homepage: https://github.com/mzrtt367-ai/markos-repo
+Description: MARK Files - fast file explorer for MARK OS
+ Opens folders with thousands of files without freezing: names are read first and
+ shown in batches, sizes and dates are filled only when a row is on screen, and
+ the window stays responsive while copies, moves, deletes and folder sizes run on
+ worker threads.
+ .
+ Tabs, a path bar, back/up, instant name filtering in the current folder, image
+ thumbnails generated in the background and cached on disk, and a preview pane for
+ images, text and PDF.
+ .
+ Copy and move run in parallel (up to 8 files at once) with real byte progress;
+ delete always goes to the freedesktop trash after a confirmation, and the last
+ operation can be undone.
+ .
+ MARK is inside: ask "فين الملف الفلاني" to search the local name index, or
+ "رتّبلي المجلد ده" to sort files into folders by type or by date. Everything is
+ local, needs no network, no API key and no root.
+
 Package: mark-keys
 Version: 1.0.0
 Architecture: all
