@@ -1,3 +1,29 @@
+Package: mark-keys
+Version: 1.0.0
+Architecture: all
+Maintainer: MARK OS <packages@markos.local>
+Installed-Size: 96
+Depends: python3 (>= 3.8)
+Recommends: python3-pyqt6, fonts-noto-core, libsecret-tools
+Filename: pool/main/mark-keys_1.0.0_all.deb
+Size: 24092
+MD5sum: a285653d6ec0032b52de53c278480abd
+SHA1: 5318d4d14b6b80ff834b88bb8fce2981fa452467
+SHA256: 94261b12f571cb7f619ac9c05983a2304b92bf4c91cdc46a9fb434c93c4354be
+Section: utils
+Priority: optional
+Homepage: https://github.com/mzrtt367-ai/markos-repo
+Description: مفاتيح مارك - all Mark API keys in one page
+  صفحة واحدة في إعدادات مارك فيها كل مفاتيحه (Gemini، Groq، OpenRouter، وأي
+  مزوّد تاني) في مكان واحد، وكل مفتاح جنبه حالته (شغال / متزنق / غلط)، وزرار
+  «اختبر» بيعمل نداء حقيقي ويقول النتيجة، والحد المتبقي لو المزوّد بيرجّعه.
+  .
+  مارك بيبدّل لوحده للمفتاح اللي بعده لما واحد يتزنق (401/402/403/429)، وبوابة
+  محلية اختيارية بتخلّي التبديل يشتغل من غير أي تعديل في كود مارك.
+  .
+  المفاتيح مش بتتكتب في أي لوج، وبتتخزن في خزنة النظام لو موجودة، وإلا في مخزن
+  مارك المشترك بصلاحية 600. الواجهة PyQt6 وبتشترك في نفس ألوان وخطوط مارك.
+
 Package: markguard
 Version: 1.0.0
 Architecture: all
