@@ -28,6 +28,34 @@ Description: Mark Boost - why the machine is slow, plus a game mode for MARK OS
  The window needs no root; only game mode talks to the helper over a local
  socket, and members of the "markboost" group are allowed to use it.
 
+Package: mark-dictation
+Version: 1.0.0
+Architecture: all
+Maintainer: MARK OS <mzrtt367@gmail.com>
+Installed-Size: 164
+Depends: python3 (>= 3.10), python3-xlib, xdotool, xclip, libnotify-bin, alsa-utils | pulseaudio-utils | pipewire-bin
+Recommends: python3-pyqt6
+Suggests: kdotool, wtype
+Filename: pool/main/mark-dictation_1.0.0_all.deb
+Size: 18638
+MD5sum: 27a8348afecfe4afab681ada9373009b
+SHA1: ab27e5e80b9bc90122c60bb9c37d9e2ca08d2f17
+SHA256: 084e0cba064d7c76df35c267c98175547ebd5ea9be5638d471861cb80922a0b3
+Section: utils
+Priority: optional
+Homepage: https://github.com/mzrtt367-ai/markos-repo
+Description: Egyptian Arabic dictation into any app for MARK OS
+ One hotkey anywhere in the system starts listening; speak Egyptian Arabic and
+ the recognised text lands in whichever field has the cursor - browser, editor,
+ chat app, terminal, anything.
+ .
+ Audio is captured locally, held in memory only, and transcribed by the Google
+ Gemini API with the same key MARK already stores, then typed or pasted into the
+ focused window. No root, no setuid, no microphone capture outside a dictation.
+ .
+ Full support on the Plasma X11 session. On Wayland it inserts through kdotool or
+ wtype when one of them is installed, otherwise it leaves the text on the clipboard.
+
 Package: mark-keys
 Version: 1.0.0
 Architecture: all
@@ -145,6 +173,37 @@ Section: utils
 Priority: optional
 Description: Mark Guard runtime - the Electron engine Mark Guard runs on
  Installed once. Application updates ship only the small markguard package.
+
+Package: markhands
+Version: 1.0.0
+Architecture: all
+Maintainer: MARK OS <mark@markos.local>
+Installed-Size: 260
+Depends: python3 (>= 3.10), python3-pyqt6 | python3-tk, xdotool, xclip | xsel
+Recommends: ydotool, libnotify-bin, fonts-noto-core
+Filename: pool/main/markhands_1.0.0_all.deb
+Size: 37686
+MD5sum: b543970c3b2cb5e2edbe13fc7f8af02a
+SHA1: f343d8f8c4161ea964495cafad7b95fa96c80743
+SHA256: 1b174f923a87085686125d43794aa1c0fa977fed9fd527ecbe38004aee4d9598
+Section: utils
+Priority: optional
+Homepage: https://github.com/mzrtt367-ai/markos-repo
+Description: MARK OS - Mark's hands: mouse and keyboard with an Arabic approval card
+ Mark can now actually act: move the mouse, click, type, press keys and
+ open programs. Every step that types or changes something asks first with
+ an Arabic card (what Mark wants to do, why, and how long is left), writes
+ a line to an audit log, and can be stopped at any moment.
+ .
+ The package does not rebuild Mark. It routes the app's existing
+ move_mouse/click_at/type_text/press_keys tools through a single gate by
+ replacing resources/app/input.js, keeping the original as a backup.
+ Mouse moves and scrolling pass silently; clicks, typing, keys and opening
+ programs always ask. No shell commands at all.
+ .
+ Stop: Ctrl+Alt+H, the "stop Mark" button on the card, or mark-hands stop.
+ Log window in the applications menu: "Mark hands log".
+ Check everything with: mark-hands self-check
 
 Package: markos-branding
 Version: 1.0.0
