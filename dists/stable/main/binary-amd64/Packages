@@ -444,6 +444,28 @@ Description: MARK OS names for an installed system
  on the machine are skipped, so the package installs on a system that does not
  have all of them.
 
+Package: markos-fastcopy
+Version: 1.0.0
+Architecture: all
+Maintainer: MARK OS <packages@markos.local>
+Installed-Size: 40
+Depends: python3 (>= 3.8), rsync, kdialog, kde-cli-tools
+Recommends: dolphin
+Filename: pool/main/markos-fastcopy_1.0.0_all.deb
+Size: 4456
+MD5sum: 73dc0d623ecbdcd309c24db6cc6d65cc
+SHA1: feb9c9d914c27b6d7733bb6c7d1baa18d394c14a
+SHA256: bebf26094beb8ae1e833819417861c0c162e16d8902eaabd45e7476762ecd44f
+Section: utils
+Priority: optional
+Description: Dolphin fast copy and fast move entries (rsync with progress)
+ Adds two entries to Dolphin's context menu, انسخ بسرعة and انقل بسرعة, which
+ copy or move with rsync -a behind a real KDE progress bar. They warn and fall
+ back to Dolphin's own copy engine when the destination is a network share or
+ a removable flash drive, where rsync has no speed advantage.
+ .
+ Dolphin's normal Copy/Move entries are left untouched.
+
 Package: markos-session
 Version: 1.2.0
 Architecture: all
