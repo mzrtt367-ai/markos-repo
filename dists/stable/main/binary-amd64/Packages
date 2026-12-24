@@ -1,3 +1,33 @@
+Package: mark-boost
+Version: 1.0.0
+Architecture: all
+Maintainer: MARK OS <mark@markos.local>
+Installed-Size: 216
+Depends: python3 (>= 3.9), systemd
+Recommends: python3-pyqt6
+Filename: pool/main/mark-boost_1.0.0_all.deb
+Size: 24924
+MD5sum: 8737d17190339f5db47f6ceaf637821d
+SHA1: 4f74617f41563213e75c9088c4c89ecee547ad3a
+SHA256: 78ef21315d355b94230e2cfaebd90cdca4cc5b6ff495f13f53f2209956851fac
+Section: utils
+Priority: optional
+Homepage: https://github.com/mzrtt367-ai/markos-repo
+Description: Mark Boost - why the machine is slow, plus a game mode for MARK OS
+ Shows RAM, CPU, disk and process usage in one window, says in plain Egyptian
+ Arabic what is eating the machine, and offers one button that closes the heavy
+ non-system programs it found.
+ .
+ Game mode stops background indexers and update timers, freezes file indexing
+ and drops caches. Everything it changes is written to
+ /var/lib/mark-boost/state.json before it is applied, and restored when the
+ window closes, when the helper loses contact with it, when the time limit runs
+ out, after a crash, or at the next boot (mark-boost-restore.service).
+ .
+ No process owned by another user and no core system service is ever touched.
+ The window needs no root; only game mode talks to the helper over a local
+ socket, and members of the "markboost" group are allowed to use it.
+
 Package: mark-keys
 Version: 1.0.0
 Architecture: all
@@ -23,6 +53,61 @@ Description: مفاتيح مارك - all Mark API keys in one page
   .
   المفاتيح مش بتتكتب في أي لوج، وبتتخزن في خزنة النظام لو موجودة، وإلا في مخزن
   مارك المشترك بصلاحية 600. الواجهة PyQt6 وبتشترك في نفس ألوان وخطوط مارك.
+
+Package: mark-keys
+Version: 1.0.1
+Architecture: all
+Maintainer: MARK OS <packages@markos.local>
+Installed-Size: 94
+Depends: python3 (>= 3.8)
+Recommends: python3-pyqt6, fonts-noto-core, libsecret-tools
+Filename: pool/main/mark-keys_1.0.1_all.deb
+Size: 24946
+MD5sum: 38c2cf9a8bfab1395bd07cf589900951
+SHA1: 9da82bf3ac595b937b66be570f2ddf1ca901f1ed
+SHA256: fbdaaa5a9e43fb15ba9e96efb4744817acaa36b7e25f04c3849ece415280bcab
+Section: utils
+Priority: optional
+Homepage: https://github.com/mzrtt367-ai/markos-repo
+Description: مفاتيح مارك - all Mark API keys in one page
+  صفحة واحدة في إعدادات مارك فيها كل مفاتيحه (Gemini، Groq، OpenRouter، وأي
+  مزوّد تاني) في مكان واحد، وكل مفتاح جنبه حالته (شغال / متزنق / غلط)، وزرار
+  «اختبر» بيعمل نداء حقيقي ويقول النتيجة، والحد المتبقي لو المزوّد بيرجّعه.
+  .
+  مارك بيبدّل لوحده للمفتاح اللي بعده لما واحد يتزنق (401/402/403/429)، وبوابة
+  محلية اختيارية بتخلّي التبديل يشتغل من غير أي تعديل في كود مارك.
+  .
+  المفاتيح مش بتتكتب في أي لوج، وبتتخزن في خزنة النظام لو موجودة، وإلا في مخزن
+  مارك المشترك بصلاحية 600. الواجهة PyQt6 وبتشترك في نفس ألوان وخطوط مارك.
+
+Package: markdata
+Version: 1.0.0
+Architecture: all
+Maintainer: MARK OS <packages@markos.local>
+Installed-Size: 139
+Depends: python3 (>= 3.9), iproute2
+Recommends: python3-pyqt6, libnotify-bin
+Filename: pool/main/markdata_1.0.0_all.deb
+Size: 77526
+MD5sum: fbbab3618f2cfe3eabc32da6c9f10c66
+SHA1: 4559cb6ad73d8a036fc453b2ba74f179c0db1301
+SHA256: 13ecca16731e0357ecb488544b18a7a19a202d49a86c098344123deceb35e0bf
+Section: utils
+Priority: optional
+Homepage: https://github.com/mzrtt367-ai/markos-repo
+Description: عدّاد بيانات مارك - internet usage per program for MARK OS
+ Shows which program is eating the connection and how much, per day and for the
+ whole month, with a pause button for anything downloading in the background and
+ a limit that warns when a program passes it.
+ .
+ Machine totals come from /proc/net/dev. Per-program numbers come from the TCP
+ socket counters ss reports, so programs that use UDP (video, calls) appear in
+ the total but not always under their own name. Nothing here needs root, nothing
+ changes a firewall rule, and the background sampler is a plain user process
+ that can be stopped at any time.
+ .
+ mark-data --self-check prints which of those sources really work on the
+ machine, and says so plainly when one of them does not.
 
 Package: markguard
 Version: 1.0.0

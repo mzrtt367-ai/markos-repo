@@ -2,16 +2,16 @@ Origin: MARK OS
 Label: MARK OS
 Suite: stable
 Codename: stable
-Date: Thu, 24 Dec 2026 18:57:10 +0000
+Date: Thu, 24 Dec 2026 18:59:42 +0000
 Architectures: amd64
 Components: main
 Description: MARK OS updates (Mark, Sahm, MARK Store, MARK Guard)
 MD5Sum:
- e3614cb08fabfab5e0e18f5c049f7971 6824 main/binary-amd64/Packages
- 9d627dfd42586fe75b61bbe27ed66d62 3201 main/binary-amd64/Packages.gz
+ 96ac11a1c1a065a494fadd3bc8028fff 10919 main/binary-amd64/Packages
+ ed7e5b65dfc6afb67529694fa0a3cab4 4375 main/binary-amd64/Packages.gz
 SHA1:
- 77a25405614c4fc165763b789aa1d0cba0b2a851 6824 main/binary-amd64/Packages
- 570425a470983987e55a023183ab8ad5bfa7930b 3201 main/binary-amd64/Packages.gz
+ 7ca5ddf92e4edac29776a644a84f6a3b319011e2 10919 main/binary-amd64/Packages
+ 04703f7bce4a769d34f2f7274d5c330db488da7c 4375 main/binary-amd64/Packages.gz
 SHA256:
- 7b9afa75db4c83387a268ff43ec1f014235f17460e1a6e2729a742b4c2e8ce37 6824 main/binary-amd64/Packages
- f0702300df3cca0b298bc01eaf6db07a54f7650d3771641ad48dbb37dd9accc7 3201 main/binary-amd64/Packages.gz
+ be2ff507b3f3f2fd66f4b45718b754e2c86f290a3394a879c56b9b2f01be0623 10919 main/binary-amd64/Packages
+ 017a4c9388efd79910bae20d53678acb06671a12dd8962dcc2b198298c65e41e 4375 main/binary-amd64/Packages.gz
