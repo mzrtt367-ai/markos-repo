@@ -19,32 +19,6 @@ Description: Mark Guard - on-demand virus scanner for MARK OS
  it. No daemon, no background service, no scheduled scan. Uses the system
  ClamAV database, and refuses to claim a scan when the engine is not working.
 
-Package: markos-branding
-Version: 1.0.0
-Architecture: all
-Maintainer: MARK OS <markos@mark.local>
-Installed-Size: 56
-Depends: sed
-Filename: pool/main/pool/main/pool/main/markos-branding_1.0.0_all.deb
-Size: 5022
-MD5sum: 9ac0e2e52f94b5a6df60df2d12937f5c
-SHA1: 6842e69220703963cff8ad2dd856c13f9be52407
-SHA256: fe18e19b02493d91f0a7a55854dd6ec06427b7404c7699245e490e04c99bbcf3
-Section: admin
-Priority: optional
-Description: MARK OS names for an installed system
- Replaces the HorusOS name with MARK OS in the places a user sees it:
- /etc/os-release and /etc/lsb-release, the GRUB boot menu entries
- (/etc/default/grub, /etc/default/grub.d and the /etc/grub.d/10_linux entry
- wrapper), the Plymouth splash theme names, the Calamares installer text and
- System Settings > About this System.  The postinst runs update-grub so the
- boot menu is regenerated.
- .
- Every changed file is copied to /var/backups/markos-branding first, and
- "markos-branding --restore" puts the originals back.  Files that are missing
- on the machine are skipped, so the package installs on a system that does not
- have all of them.
-
 Package: markshell
 Version: 1.0.1
 Architecture: all
