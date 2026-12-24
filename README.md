@@ -37,7 +37,9 @@ sudo apt install --only-upgrade sahm-layer-brave
 | `sahm-layer-brave` | طبقة سهم على Brave: مساعد مارك جوه المتصفح، فحص التنزيلات بـClamAV، صفحة البداية | محتاجة `brave-browser` و`clamav` من مستودعاتهم |
 | `markshell` | شل مارك بواجهة نوفا | `panel-entry.sh` بيتشغّل يدوي (مش بيلمس البانل لوحده) |
 | `markstore` | متجر تطبيقات MARK بثلاث خانات | |
-| `markguard` | برنامج الحماية بشكل مارك | |
+| `markguard` | برنامج الحماية بشكل مارك | محتاج `markguard-runtime` |
+| `markguard-runtime` | الرانتايم اللي markguard بيشتغل عليه (Electron 33.4.11، ~77 ميجا) | `amd64` بس |
+| `markos-branding` | تغيير أسماء النظام وقائمة البوت لـMARK OS على الجهاز المثبّت | |
 
 الحزم اللي عندها `Depends` على برامج بره المستودع (زي Brave و ClamAV) لازم تكون موجودة في
 `/etc/apt/sources.list.d/` على الجهاز، وإلا `apt install` هيرفض.
@@ -72,6 +74,19 @@ git push
 3. بيكتب `dists/stable/Release` بأحجام وبصمات MD5/SHA1/SHA256 للملفين
 
 محتاج `dpkg-dev` (فيه `dpkg-scanpackages`): `sudo apt install dpkg-dev`.
+
+### لو الحزمة أكبر من 25 ميجا
+
+الرفع من على جيتهاب في المتصفح بياخد 25 ميجا للملف الواحد. الأكبر من كده بيترفع مقسّم:
+
+```bash
+split -b 19M markguard-runtime_33.4.11_amd64.deb mgr.part-
+for f in mgr.part-*; do n=${f##*-}; cp "$f" "markguard-runtime_33.4.11_amd64.deb.part-${n}-of-04"; done
+```
+
+ارفع الأجزاء الأربعة في جذر المستودع بنفس الأسماء دي بالظبط، وGitHub Actions هيستنى لحد ما
+كل الأجزاء توصل، بعدين يلزّقهم في ملف واحد ويبنى الفهارس.
+لو عندك git على جهاز، `git push` بياخد لحد 100 ميجا للملف، فمش محتاج التقسيم.
 
 ## 4) إشعارات التحديث في Discover / PackageKit
 
