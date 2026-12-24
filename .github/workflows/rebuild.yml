@@ -24,6 +24,26 @@ jobs:
       - name: Install dpkg-dev
         run: sudo apt-get update -qq && sudo apt-get install -y -qq dpkg-dev
 
+      - name: Assemble split packages
+        run: |
+          # ملف أكبر من 25 ميجا بيترفع مقسّم: foo.deb.part-00-of-04 ... part-03-of-04
+          # الخطوة دي بتستنى لحد ما كل الأجزاء تبقى موجودة، بعدين تلزّقهم في ملف واحد.
+          shopt -s nullglob
+          for first in *.deb.part-00-of-*; do
+            [ -e "$first" ] || continue
+            total="${first##*-of-}"
+            base="${first%.part-00-of-*}"
+            have=$(ls "$base".part-*-of-"$total" 2>/dev/null | wc -l)
+            if [ "$have" -eq "$((10#$total))" ]; then
+              cat "$base".part-*-of-"$total" > "$base"
+              rm -f "$base".part-*-of-"$total"
+              echo "assembled $base ($(stat -c%s "$base") bytes)"
+              # build-repo.sh هينقله لـ pool/main في الخطوة اللي بعده
+            else
+              echo "waiting for $base: $have of $total parts"
+            fi
+          done
+
       - name: Build indexes
         run: |
           chmod +x build-repo.sh
